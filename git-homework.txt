@@ -6,3 +6,6 @@ git add <file> is for adding a specific file that was just changed, git add . is
 
 3. What does git push do? What does git pull do?
 Git pull downloads and merges the code. Git push uploads your changes to GitHub.
+
+4. What’s the difference between fetch and pull?
+fetch gets updates from remote repository but doesnt change the local files. pull gets the updates and also updates the files.
