@@ -3,3 +3,6 @@ Git is a tool that helps track changes on your own computer, GitHub allows you t
 
 2. What’s the difference between ‘git add <file>’, ‘git add .’, and ‘git add -A’
 git add <file> is for adding a specific file that was just changed, git add . is to add eveything you changed in the current directory and git add -A is for adding everything you just changed. 
+
+3. What does git push do? What does git pull do?
+Git pull downloads and merges the code. Git push uploads your changes to GitHub.
